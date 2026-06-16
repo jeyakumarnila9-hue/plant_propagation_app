@@ -1,0 +1,51 @@
+name: plant_propagation_app
+description: "Educational platform for plant propagation and identification."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local Storage for Favorites and History
+  shared_preferences: ^2.2.3
+
+  # Icons and Multimedia
+  cupertino_icons: ^1.0.6
+  video_player: ^2.8.1
+
+  # Image Handling and API Calls
+  image_picker: ^1.0.7
+  http: ^1.2.0
+
+  # AI Integration Engine
+  google_generative_ai: ^0.4.6
+
+  # Permissions (Required for Camera/Gallery access)
+  permission_handler: ^11.3.1
+  firebase_core: ^4.9.0
+  cloud_firestore: ^6.4.1
+  image: ^4.8.0
+
+  # Machine Learning local engine (Replaced ffi)
+  tflite_flutter: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asset Directories Configuration
+  assets:
+    - assets/videos/background_video.mp4
+    - assets/images/
+    - assets/images/plants/
+    - assets/models/plant_classifier.tflite

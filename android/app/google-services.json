@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824584481260",
+    "project_id": "plant-propagation-app",
+    "storage_bucket": "plant-propagation-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824584481260:android:f82a84b9fb7633bb0e38c9",
+        "android_client_info": {
+          "package_name": "com.example.plant_propagation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWrZ354KdqTk9Ds4cU0e9YKfEFyyBoBLc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
